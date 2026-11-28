@@ -1,0 +1,63 @@
+{
+  "nodes": {
+    "craft-fonts": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1792901309,
+        "narHash": "sha256-BfFMLP2LLrKS246gGpj26ECVRa5/Ggzkesf0OBrfGu8=",
+        "owner": "storytold",
+        "repo": "craft-fonts",
+        "rev": "37827adc41fd165f9a9234ac40f94dbad353aa69",
+        "type": "github"
+      },
+      "original": {
+        "owner": "storytold",
+        "repo": "craft-fonts",
+        "rev": "37827adc41fd165f9a9234ac40f94dbad353aa69",
+        "type": "github"
+      }
+    },
+    "figcraft-src": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1794443938,
+        "narHash": "sha256-L2mSlcFhvTcJMY2t+WIk+mIJfks6Kr9Sgvz0oHecsK8=",
+        "owner": "storytold",
+        "repo": "figcraft",
+        "rev": "4acc293c2ec941ac1400837ee7e3ab51780399f8",
+        "type": "github"
+      },
+      "original": {
+        "owner": "storytold",
+        "ref": "v0.18.1",
+        "repo": "figcraft",
+        "type": "github"
+      }
+    },
+    "nixpkgs": {
+      "locked": {
+        "lastModified": 1795234589,
+        "narHash": "sha256-f/VVvxf5RsQgWVhUtefoca5ktVg0DA2bnkMOcmSnozo=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "2786a2a72088ecf32aea5b3ec52099e6a7cff78f",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "root": {
+      "inputs": {
+        "craft-fonts": "craft-fonts",
+        "figcraft-src": "figcraft-src",
+        "nixpkgs": "nixpkgs"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}
